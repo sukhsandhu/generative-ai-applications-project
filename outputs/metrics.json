@@ -1,0 +1,10 @@
+{
+  "rows": 1797,
+  "input_features": 64,
+  "latent_dim": 8,
+  "epochs": 18,
+  "final_loss": 24.88762967427572,
+  "final_reconstruction_loss": 22.613589045206705,
+  "final_kl_loss": 2.2740407307942707,
+  "generated_samples": 20
+}
