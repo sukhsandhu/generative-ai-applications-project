@@ -2,15 +2,19 @@ Public GitHub Repository Evidence
 
 Author: Sukh Sandhu
 Repository: https://github.com/sukhsandhu/generative-ai-applications-project
+Evidence refreshed: 2026-06-29
 
 Branches:
-development
+  development
 * main
   remotes/origin/development
   remotes/origin/main
 
-Commit history:
-* c0901ec (HEAD -> main, origin/main) Document repository evidence
+Substantive commit history:
+* 7deec4d (HEAD -> main, origin/main) Fix notebook execution indentation
+* aec063c Add Udacity submission filename aliases
+* f3cfc7e Add public GitHub repository link
+* c0901ec Document repository evidence
 *   3fe8382 Merge development evidence
 |\  
 | * d8d2ca4 (origin/development, development) Add development branch notes
@@ -18,4 +22,4 @@ Commit history:
 * 4c8662a Initial capstone project structure
 
 Rubric note:
-The public repository includes multiple commits on main and an additional development branch.
+The public repository includes multiple commits on main and an additional development branch. The notebook execution fix is included in the commit history. A final evidence-refresh commit may appear above the material commits because this file is updated after the notebook fixes are prepared.
